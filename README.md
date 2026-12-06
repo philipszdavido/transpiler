@@ -1,5 +1,7 @@
 # transpiler
 
+[![ARL check](https://arlcoin.io/api/v1/verifications/0x6839825b63abeb1a85971c86d983b7b8fe14a1215a41972770689842147305ff/badge.svg)](https://arlcoin.io/verify/?id=0x6839825b63abeb1a85971c86d983b7b8fe14a1215a41972770689842147305ff)
+
 A zero-dependency transpiler that lowers ES2015+ `class` syntax to ES5 constructor functions. Everything that isn't class syntax is copied through byte-for-byte, comments and formatting included.
 
 ```js
